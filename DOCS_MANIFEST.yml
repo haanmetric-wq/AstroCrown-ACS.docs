@@ -1,0 +1,54 @@
+version: 0.1
+description: >
+  Master index of all AstroCrown ACS documentation.
+  Each entry links to the exact core/data/governance/results/benchmarks tags it describes.
+
+defaults:
+  tags:
+    core_tag: "v0.1.0-core-scaffold"
+    data_tag: "v0.1.0-data-scaffold"
+    governance_tag: "v0.1.0-governance-scaffold"
+    results_tag: "v0.1.0-results-scaffold"
+    benchmarks_tag: "v0.1.0-benchmarks-scaffold"
+
+sections:
+  preregistration:
+    - file: preregistration/ACS_prereg_v0_1.md
+      summary: >
+        Locked hypotheses, metrics, tiers, and analysis plan for ACS Monte Carlo v0.1.
+      tags:
+        core_tag: "v0.1.0-core-scaffold"
+        data_tag: "v0.1.0-data-scaffold"
+        governance_tag: "v0.1.0-governance-scaffold"
+
+  methodology:
+    - file: methodology/ACS_methodology_v0_1.md
+      summary: >
+        Technical details: path generation, EVT tails, DRO selection, scenario folds, stability regularization.
+      tags:
+        core_tag: "v0.1.0-core-scaffold"
+        data_tag: "v0.1.0-data-scaffold"
+        governance_tag: "v0.1.0-governance-scaffold"
+        results_tag: "v0.1.0-results-scaffold"
+
+  diagrams:
+    - file: diagrams/ACS_architecture_v0_1.svg
+      summary: >
+        Architecture diagram showing core/data/governance/results/benchmarks/docs relationships.
+      tags:
+        core_tag: "v0.1.0-core-scaffold"
+        data_tag: "v0.1.0-data-scaffold"
+        governance_tag: "v0.1.0-governance-scaffold"
+        results_tag: "v0.1.0-results-scaffold"
+        benchmarks_tag: "v0.1.0-benchmarks-scaffold"
+
+  glossary:
+    - file: glossary/ACS_glossary_v0_1.md
+      summary: >
+        Definitions of all key terms and metrics used in ACS documentation.
+      tags:
+        core_tag: "v0.1.0-core-scaffold"
+        data_tag: "v0.1.0-data-scaffold"
+        governance_tag: "v0.1.0-governance-scaffold"
+        results_tag: "v0.1.0-results-scaffold"
+        benchmarks_tag: "v0.1.0-benchmarks-scaffold"
