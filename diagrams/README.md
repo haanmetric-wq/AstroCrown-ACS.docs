@@ -1,8 +1,6 @@
-# Diagrams
+## AstroCrown ACS Constellation Map
 
-System and process diagrams for ACS and NOVA governance.
+![AstroCrown ACS Constellation Map](AstroCrown_ACS_constellation.jpeg)
 
-- Architecture overviews (core/data/governance/results/benchmarks/docs)
-- Execution flow: pure-floor vs fee-aware triggers
-- Data lineage and tag-linking
-- Use SVG/PNG; include a short caption in the PR/commit
+This diagram shows the six repositories, their scaffold tags, and the cross‑repo tag links defined in each manifest.  
+It serves as a visual reference for the reproducible architecture of the AstroCrown ACS constellation.
