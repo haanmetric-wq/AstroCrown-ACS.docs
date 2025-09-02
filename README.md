@@ -2,7 +2,6 @@
 Documentation hub for AstroCrown ACS — preregistration, methodology, diagrams, glossary, and cross-repo references.
 ## Constellation Overview
 
-![AstroCrown ACS Constellation Map]
-(AstroCrown_ACS_constellation.png)
+![AstroCrown ACS Constellation Map](AstroCrown_ACS_constellation.png)
 
 *See the full constellation map with detailed legend in the [diagrams folder](diagrams/README.md).*
