@@ -1,0 +1,32 @@
+{
+  "title": "Preface — The Purpose Behind the Numbers",
+  "version": "1.0.0",
+  "date": "2025-09-03",
+  "type": "narrative",
+  "summary": "Preface for the AstroCrown ACS Monte Carlo report, explaining purpose, universality, and the AI-orchestrated scale (billions of simulated market paths).",
+  "keywords": [
+    "AstroCrown",
+    "ACROWN",
+    "ACS",
+    "Monte Carlo",
+    "AI orchestration",
+    "anti-crash",
+    "floor",
+    "roof",
+    "reserve",
+    "BTC",
+    "ETH",
+    "PAXG",
+    "USDC",
+    "Space Empire"
+  ],
+  "links": {
+    "doc_path": "docs/preface_v1.0.0.md",
+    "config_ids": [],
+    "next": ["docs/AI_CONTINUE.md"]
+  },
+  "integrity": {
+    "doc_sha256": "",
+    "notes": "Optional: fill doc_sha256 with a checksum of the Markdown file to let AIs verify exact content integrity."
+  }
+}
