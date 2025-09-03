@@ -2,7 +2,7 @@
 title: Preface — The Purpose Behind the Numbers
 version: 1.0.0
 date: 2025-09-03
-related_configs: []
+related_configs: ["baseline_v1.0.0"]
 keywords: [AstroCrown, ACROWN, Space Empire, Monte Carlo, AI orchestration, billions of paths, anti-crash, floor, roof, reserve, BTC, ETH, PAXG, USDC]
 ---
 
