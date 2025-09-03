@@ -20,10 +20,11 @@
     "USDC",
     "Space Empire"
   ],
-  "links": {
-    "doc_path": "docs/preface_v1.0.0.md",
-    "config_ids": [],
-    "next": ["docs/AI_CONTINUE.md"]
+"links": {
+  "doc_path": "docs/preface_v1.0.0.md",
+  "config_ids": ["baseline_v1.0.0"],
+  "config_urls": ["https://github.com/haanmetric-wq/astroCrown-ACS.data/blob/main/config/baseline_v1.0.0.yaml"],
+  "next": ["docs/AI_CONTINUE.md"]
   },
   "integrity": {
     "doc_sha256": "",
